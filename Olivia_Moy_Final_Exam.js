@@ -17,12 +17,12 @@ const questions = [
   {
     question: "What is the best flavor of jelly for a PB&J?",
     options: ["Strawberry", "Blueberry", "Raspberry", "Grape", "Apricot", "Lingonberry"],
-    answer: 4
+    answer: 3
   },
   {
     question: "Where is Kingsborough Community College?",
     options: ["Manhattan", "Queens", "Brooklyn", "Staten Island", "Bronx", "Long Island"],
-    answer: 3
+    answer: 2
   },
 
 ];
